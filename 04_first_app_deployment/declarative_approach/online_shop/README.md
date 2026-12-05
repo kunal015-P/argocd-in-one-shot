@@ -112,7 +112,7 @@ metadata:
 spec:
   project: default                 # ArgoCD Project (logical grouping of apps)
   source:
-    repoURL: https://github.com/<your-username>/argocd-demos.git   # Git repo containing manifests
+    repoURL: https://github.com/kunal015-P/argocd-demos.git   # Git repo containing manifests
     targetRevision: main           # Git branch or tag (e.g., main, dev, release-1.0)
     path: declarative_approach/online_shop   # Path inside repo where manifests live
   destination:
